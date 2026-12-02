@@ -1,0 +1,9 @@
+#pragma once
+void run_all_tests();
+void test_find_usual();
+void test_find_in_common();
+void test_find_same_size();
+void test_not_found();
+void test_find_nothing();
+void test_find_nothing_in_nothing();
+void test_find_in_nothing();
